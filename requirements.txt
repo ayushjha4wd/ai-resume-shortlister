@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+sentence-transformers
+numpy
+pypdf
+python-docx
+python-multipart
+modelcontextprotocol
